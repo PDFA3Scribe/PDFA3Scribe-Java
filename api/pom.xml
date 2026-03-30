@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 
+                             http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <parent>
+    <groupId>io.github.pdfa3scribe</groupId>
+    <artifactId>pdfa3scribe-parent</artifactId>
+    <version>1.1.0</version>
+  </parent>
+
+  <artifactId>pdfa3scribe-api</artifactId>
+  <packaging>jar</packaging>
+  
+  <name>PDF Scribe API</name>
+  <description>API for PDF Scribe - Interface for content plotting and writing</description>
+
+  <dependencies>
+    <dependency>
+      <groupId>org.apache.pdfbox</groupId>
+      <artifactId>pdfbox</artifactId>
+      <version>3.0.2</version>
+    </dependency>
+    <!-- <dependency>
+      <groupId>io.github.pdfa3scribe</groupId>
+      <artifactId>pdfa3scribe-impl</artifactId>
+      <version>${project.version}</version>
+    </dependency> -->
+    <dependency>
+      <groupId>org.projectlombok</groupId>
+      <artifactId>lombok</artifactId>
+      <version>1.18.38</version>
+      <scope>provided</scope>
+    </dependency>
+  </dependencies>
+
+</project>

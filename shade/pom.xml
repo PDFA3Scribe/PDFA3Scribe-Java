@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 
+                             http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>io.github.pdfa3scribe</groupId>
+        <artifactId>pdfa3scribe-parent</artifactId>
+        <version>1.1.0</version>
+    </parent>
+
+    <artifactId>pdfa3scribe</artifactId>    <!-- final artifact -->
+    <packaging>jar</packaging>
+
+    <name>PDF Scribe Library</name>
+    <description>
+        A library for PDF manipulation and data plotting, making PDF generation intuitive.
+    </description>
+
+    <dependencies>
+        <dependency>
+            <groupId>io.github.pdfa3scribe</groupId>
+            <artifactId>pdfa3scribe-api</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>io.github.pdfa3scribe</groupId>
+            <artifactId>pdfa3scribe-impl</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-shade-plugin</artifactId>
+                <executions>
+                    <execution>
+                        <phase>package</phase>
+                        <goals>
+                            <goal>shade</goal>
+                        </goals>
+                        <configuration>
+                            <transformers>
+                                <transformer implementation="org.apache.maven.plugins.shade.resource.ServicesResourceTransformer"/>
+                            </transformers>
+                            <relocations>
+                                <relocation>
+                                    <pattern>io.github.pdfa3scribe.impl</pattern>
+                                    <shadedPattern>io.github.pdfa3scribe.internal.impl</shadedPattern>
+                                </relocation>
+                            </relocations>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </build>
+
+</project>
