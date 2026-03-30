@@ -1,9 +1,13 @@
-# PDF Scribe
+# PDFA3Scribe
 
 [![Maven Central](https://img.shields.io/maven-central/v/io.github.pdfa3scribe/pdfa3scribe.svg?label=Maven%20Central)](https://search.maven.org/search?q=g:%22io.github.pdfa3scribe%22%20AND%20a:%22pdfa3scribe%22)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-**PDF Scribe** is a powerful, enterprise-grade Java library designed to simplify complex PDF generation and manipulation. It provides a high-level abstraction over Apache PDFBox, enabling developers to plot structured data (JSON) onto PDF layouts defined via YAML or Properties files, ensuring PDF/A-3 compliance, and embedding dynamic content like Barcodes, QR Codes, and Mustache-templated text.
+**PDFA3Scribe** is a powerful, enterprise-grade Java library designed to simplify complex PDF generation and manipulation. It provides a high-level abstraction over Apache PDFBox, enabling developers to plot structured data (JSON) onto PDF layouts defined via YAML or Properties files, ensuring PDF/A-3 compliance, and embedding dynamic content like Barcodes, QR Codes, and Mustache-templated text.
+
+## 📖 Background
+
+This project began as a hobby implementation to solve real-world PDF generation challenges during my time as a **Programmer Intern**. What started as a utility to streamline workflows has been rebranded and open-sourced to help the broader Java community handle PDF/A-3 compliance and data-driven PDF plotting with ease.
 
 ## 🚀 Key Features
 
@@ -109,4 +113,4 @@ Detailed documentation on layout configuration, barcode types, and advanced plot
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
-Built with ❤️ by [pdfa3scribe](https://github.com/pdfa3scribe)
+Built with ❤️ by [PDFA3Scribe](https://github.com/pdfa3scribe)
